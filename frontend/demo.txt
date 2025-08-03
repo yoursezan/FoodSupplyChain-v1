@@ -1,0 +1,1 @@
+forge script script/FoodSupplyChain.s.sol:DeployFoodSupplyChain --rpc-url http://127.0.0.1:8545 --private-key $DEPLOYER_PRIVATE_KEY --broadcast

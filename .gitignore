@@ -1,0 +1,16 @@
+# Node modules
+node_modules/
+node_modules
+package-lock.json
+
+# Foundry build
+Blockchain/out/
+Blockchain/cache/
+Blockchain/broadcast/
+
+# VSCode settings
+.vscode/
+
+# Other
+.env
+.DS_Store

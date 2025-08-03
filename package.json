@@ -1,0 +1,17 @@
+{
+    "name": "food-supply-chain",
+    "version": "1.0.0",
+    "description": "Food Supply Chain Management System",
+    "main": "index.js",
+    "scripts": {
+        "compile": "npx hardhat compile"
+    },
+    "devDependencies": {
+        "@nomiclabs/hardhat-waffle": "^2.0.0",
+        "hardhat": "^2.6.0"
+    },
+    "dependencies": {
+        "ethers": "^5.8.0",
+        "web3": "^4.16.0"
+    }
+}

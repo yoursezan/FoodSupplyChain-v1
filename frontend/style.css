@@ -1,0 +1,86 @@
+body {
+    font-family: Arial, sans-serif;
+    background-color: #6767ce;
+    background-image: url('images (1).jpeg'); /* Or use a gradient */
+    background-size: cover;
+    background-position: center;
+    background-attachment: fixed;
+    padding: 20px;
+    text-align: center;
+  }
+  
+  .text-box {
+    max-width: 200px;
+  position: fixed;
+  top: 20px; /* Distance from the top */
+  right: 20px; /* Distance from the right */
+  text-align: right; /* Align the text to the right */
+  color: white; /* Text color */
+  font-size: 16px; /* Text size */
+  background-color: rgba(0, 0, 0, 0.5); /* Optional: background with transparency */
+  padding: 10px; /* Add some padding for better visibility */
+  border-radius: 5px; /* Optional: rounded corners */
+}
+
+
+  .container {
+    max-width: 800px;
+    margin: 0 auto;
+    padding: 20px;
+    background-color: white;
+    background-image: url('Farmer.png'); /* Or use a gradient */
+    background-size: cover;
+    background-position: center;
+    
+    border-radius: 10px;
+    box-shadow: 0 4px 8px rgba(0, 0, 0, 0.1);
+  }
+  
+  .copyright {
+  position: absolute;
+  font-size: 8px;
+  color: #fffefe; /* Text color */
+}
+
+  h1 {
+    color: #252105;
+  
+  }
+  
+  h2 {
+    color: #3efe45;
+    text-shadow: 4px 4px 10px rgba(0, 0, 0, 0.5);
+  }
+  
+  form input {
+    margin: 5px;
+    padding: 10px;
+    width: 80%;
+    max-width: 300px;
+    font-size: 16px;
+    border: 1px solid #ccc;
+    border-radius: 5px;
+  }
+  
+  form button {
+    padding: 10px 20px;
+    background-color: #4CAF50;
+    color: white;
+    border: none;
+    cursor: pointer;
+    border-radius: 5px;
+    font-size: 16px;
+  }
+  
+  form button:hover {
+    background-color: #45a049;
+  }
+  
+  #productDetails {
+    margin-top: 20px;
+    padding: 10px;
+    background-color: #f0f0f0;
+    border-radius: 5px;
+    font-size: 16px;
+  }
+  

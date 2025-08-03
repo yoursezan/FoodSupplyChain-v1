@@ -1,0 +1,66 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Food Supply Chain</title>
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+  <div class="text-box">
+  <p>Supervisor: Prof. Dr. Md. Ahsan Habib Tareq </p>
+  <p>Co Supervisor: Mr. Md. Rajibul Palas </p>
+  <p>Team: ChainMinds</p>
+  </div>
+
+
+
+  <div class="container">
+    <h1>Food Supply Chain Management</h1>
+
+    <h2>Add Product</h2>
+    <form id="addProductForm">
+      <input type="text" id="productBatchId" placeholder="Batch ID" required><br>
+      <input type="text" id="productName" placeholder="Product Name" required><br>
+      <input type="number" id="productWeight" placeholder="Weight" required><br>
+      <input type="text" id="harvestDate" placeholder="Harvest Date" required><br>
+      <input type="text" id="productOrigin" placeholder="Origin" required><br>
+      <button type="submit">Add Product</button>
+    </form>
+
+    <h2>Add Warehouse Details</h2>
+    <form id="addWarehouseForm">
+      <input type="text" id="batchIdWarehouse" placeholder="Batch ID" required><br>
+      <input type="text" id="warehouseName" placeholder="Warehouse Name" required><br>
+      <input type="text" id="warehouseLocation" placeholder="Warehouse Location" required><br>
+      <input type="number" id="arrivalTime" placeholder="Arrival Time" required><br>
+      <input type="number" id="weightAtWarehouse" placeholder="Weight at Warehouse" required><br>
+      <button type="submit">Add Warehouse</button>
+    </form>
+
+    <h2>Add Retailer Details</h2>
+    <form id="addRetailerForm">
+      <input type="text" id="batchIdRetailer" placeholder="Batch ID" required><br>
+      <input type="text" id="retailerName" placeholder="Retailer Name" required><br>
+      <input type="text" id="retailerLocation" placeholder="Retailer Location" required><br>
+      <input type="number" id="retailTime" placeholder="Retail Time" required><br>
+      <input type="number" id="weightAtRetail" placeholder="Weight at Retail" required><br>
+      <button type="submit">Add Retailer</button>
+    </form>
+
+    <h2>Search Product by Batch ID</h2>
+    <input type="text" id="searchBatchId" placeholder="Enter Batch ID to Search"><br>
+    <button id="searchProductButton">Search Product</button>
+    <p id="productDetails"></p>
+
+    <div class="copyright">
+    &copy; dev by Arafath.
+  </div>
+  </div>
+
+  <script src="https://cdn.jsdelivr.net/npm/web3@1.6.1/dist/web3.min.js"></script>
+  <script src="app.js"></script>
+
+</body>
+</html>
